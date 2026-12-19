@@ -27,7 +27,9 @@
    "تذكير",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "O1QCtmdsJho",
+  "publish_at": "2026-12-19T16:00:00Z"
  },
  {
   "file": "hisab-small.mp4",
