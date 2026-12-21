@@ -73,7 +73,9 @@
    "تذكير",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "s0kYFSVsOa4",
+  "publish_at": "2026-12-21T12:00:00Z"
  },
  {
   "file": "khamees2d-small.mp4",
