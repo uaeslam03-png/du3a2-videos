@@ -121,7 +121,9 @@
    "تذكير",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "nVCSKLAnxe0",
+  "publish_at": "2026-12-24T12:00:00Z"
  },
  {
   "file": "muadh-small.mp4",
