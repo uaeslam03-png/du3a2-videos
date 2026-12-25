@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Amiri;font-weight:700;src:url(amiri-arabic-700-normal.woff2)}
+@font-face{font-family:"Aref Ruqaa";font-weight:700;src:url(aref-ruqaa-arabic-700-normal.woff2)}
+@font-face{font-family:Cairo;font-weight:700;src:url(cairo-latin-700-normal.woff2)}
+body{margin:0}</style><canvas id=k width=1080 height=1920></canvas><script src=timeline.js></script><script src=scenes.js></script><script>
+window.ready=(async()=>{await Promise.all(['700 50px Amiri','700 50px "Aref Ruqaa"'].map(f=>document.fonts.load(f,'سلام')));await document.fonts.load('700 50px Cairo','a');await logo.decode();init(k);return DUR})();
+window.shot=T=>{frame(T);return k.toDataURL('image/jpeg',.95).slice(23)}</script>
