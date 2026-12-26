@@ -153,7 +153,9 @@
    "تذكير",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "j8m3dRJNWeU",
+  "publish_at": "2026-12-26T12:00:00Z"
  },
  {
   "file": "awab-small.mp4",
