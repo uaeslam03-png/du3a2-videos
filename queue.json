@@ -169,7 +169,9 @@
    "تذكير",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "PmGHjIBRexk",
+  "publish_at": "2026-12-27T12:00:00Z"
  },
  {
   "file": "taif-small.mp4",
