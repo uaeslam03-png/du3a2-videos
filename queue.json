@@ -215,7 +215,9 @@
    "دعاء المذاكرة",
    "Shorts"
   ],
-  "status": "queued"
+  "status": "scheduled",
+  "video_id": "7_Rz5zxCBUQ",
+  "publish_at": "2026-12-29T12:00:00Z"
  },
  {
   "file": "mustaghfir-small.mp4",
